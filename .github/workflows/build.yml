@@ -10,11 +10,11 @@ with:
 java-version: '25'
 distribution: 'microsoft'
 - run: |
-  unzip -o auto-totem.zip
-  cd auto-totem
-  chmod +x gradlew
-  ./gradlew build
-  - uses: actions/upload-artifact@v7
+unzip -o auto-totem.zip
+cd auto-totem
+chmod +x gradlew
+./gradlew build
+- uses: actions/upload-artifact@v7
 with:
 name: auto-totem
 path: auto-totem/build/libs/*.jar
